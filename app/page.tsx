@@ -9,7 +9,7 @@ export default function Home() {
   const stats = getStats();
 
   return (
-    <main className="min-h-screen bg-slate-850 text-white p-4 md:p-6 lg:p-8 space-y-6">
+    <main className="min-h-screen bg-slate-750 text-white p-4 md:p-6 lg:p-8 space-y-6">
       {/* Header */}
       <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
